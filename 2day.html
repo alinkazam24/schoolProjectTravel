@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Letenka - Kazachstán</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bodi1">
+    <div class="container">
+      <h2>Letenka z Prahy</h2>
+      <ul>
+        <li><strong>Cena:</strong> 362,53 EUR</li>
+        <li><strong>Datum:</strong> 30. července - 8. srpna</li>
+        <li><strong>Časy:</strong> Odlet 9:15 → Přílet 12:10</li>
+        <li><strong>Doba letu:</strong> 5 hodin 55 minut</li>
+      </ul>
+      <img src="./src/plain.jpeg" alt="Letadlo" />
+      <div
+        style="display: flex; gap: 15px; justify-content: center; width: 100%"
+      >
+        <button class="buten1"><a href="1day.html">← Zpět</a></button>
+        <button class="buten1"><a href="3day.html">Dále →</a></button>
+      </div>
+    </div>
+    <!-- Модальное окно для картинок -->
+    <div id="imageModal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <img id="modalImage" class="modal-image" alt="Увеличенная картинка" />
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

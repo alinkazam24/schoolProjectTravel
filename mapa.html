@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mapa Cesty - Kazachstán</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bodi1">
+    <div class="container">
+      <h2>🗺️ Mapa Vaší Cesty Kazachstánem</h2>
+      <video
+        src="./src/video/mapa.mp4"
+        autoplay
+        controls
+        poster="posterimage.jpg"
+      ></video>
+      <p style="margin-top: 20px; font-size: 16px; color: #666">
+        Videa ukazuje trasu vašeho cestování z Prahy přes Nursultan s návštěvou
+        Bayterek Tower, jezera Taldykol a stepů Kazachstánu.
+      </p>
+      <div
+        style="
+          display: flex;
+          gap: 15px;
+          justify-content: center;
+          width: 100%;
+          margin-top: 20px;
+        "
+      >
+        <button class="buten1"><a href="zdroje.html">← Zpět</a></button>
+        <button class="buten1"><a href="index.html">🏠 Domů</a></button>
+      </div>
+    </div>
+    <!-- Модальное окно для картинок -->
+    <div id="imageModal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <img id="modalImage" class="modal-image" alt="Увеличенная картинка" />
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

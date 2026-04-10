@@ -1,0 +1,347 @@
+/* ===== ОСНОВНЫЕ СТИЛИ ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== ГЛАВНАЯ СТРАНИЦА ===== */
+.bodi {
+    background-image: url('./src/vlajka.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.bodi::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 0;
+}
+
+.bodi .container {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.bodi1 {
+    background: linear-gradient(to bottom, #f0f4f8 0%, #e8f1f6 100%);
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-y: auto;
+}
+
+/* ===== КОНТЕЙНЕР ===== */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.bodi .container h1 {
+    font-size: 72px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.bodi .container p {
+    font-size: 28px;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+
+/* Для внутренних страниц */
+.bodi1 .container {
+    background: white;
+    border-radius: 15px;
+    padding: 30px 25px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.bodi1 h2 {
+    color: #00BFFF;
+    font-size: 32px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.bodi1 h3 {
+    color: #228B22;
+    font-size: 22px;
+    margin: 15px 0;
+    font-weight: 600;
+}
+
+/* Контейнер кнопок внизу */
+.bodi1 .container>div:last-child {
+    margin-top: auto;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    width: 100%;
+}
+
+/* ===== КНОПКИ ===== */
+.buten,
+.buten1 {
+    padding: 12px 30px;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    min-width: 150px;
+}
+
+.buten {
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    color: #333;
+    box-shadow: 0 5px 15px rgba(255, 165, 0, 0.4);
+}
+
+.buten:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 165, 0, 0.6);
+}
+
+.buten a {
+    color: #333;
+    text-decoration: none;
+}
+
+.buten1 {
+    background: linear-gradient(135deg, #00BFFF 0%, #0099CC 100%);
+    color: white;
+    box-shadow: 0 5px 15px rgba(0, 191, 255, 0.4);
+    margin: 10px;
+}
+
+.buten1:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 191, 255, 0.6);
+    background: linear-gradient(135deg, #0099CC 0%, #006699 100%);
+}
+
+.buten1 a {
+    color: white;
+    text-decoration: none;
+}
+
+/* ===== СПИСКИ ===== */
+ul {
+    list-style: none;
+    text-align: left;
+    margin: 15px 0;
+    font-size: 15px;
+}
+
+li {
+    padding: 8px 15px;
+    margin: 6px 0;
+    background: linear-gradient(90deg, #f0f4f8 0%, transparent 100%);
+    border-left: 4px solid #00BFFF;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    background: linear-gradient(90deg, #e8f1f6 0%, transparent 100%);
+    border-left-color: #228B22;
+    padding-left: 25px;
+}
+
+/* ===== ИЗОБРАЖЕНИЯ ===== */
+.kufr,
+.hotel,
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    max-height: 400px;
+    margin: 15px 0;
+    transition: transform 0.3s ease;
+    object-fit: cover;
+}
+
+.bodi1 .container img {
+    max-width: 85%;
+    max-height: 400px;
+    margin: 15px auto;
+}
+
+.kufr:hover,
+.hotel:hover,
+img:hover {
+    transform: scale(1.03);
+}
+
+/* ===== ВИДЕО ===== */
+video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    max-height: 400px;
+    margin: 15px 0;
+    transition: transform 0.3s ease;
+}
+
+/* ===== ССЫЛКИ ===== */
+a {
+    color: #00BFFF;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #228B22;
+    text-decoration: underline;
+}
+
+/* ===== ПАРАГРАФЫ ===== */
+p {
+    font-size: 14px;
+    margin: 10px 0;
+    line-height: 1.4;
+}
+
+/* ===== МОДАЛЬНОЕ ОКНО ДЛЯ КАРТИНОК ===== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.modal-content {
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    position: relative;
+}
+
+.modal-image {
+    max-width: 90%;
+    max-height: 90vh;
+    object-fit: contain;
+    animation: zoomIn 0.3s ease-in;
+    border-radius: 10px;
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.modal-close {
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.modal-close:hover {
+    color: #00BFFF;
+    transform: scale(1.2);
+}
+
+/* Картинки - добавить стиль курсора */
+img {
+    cursor: pointer;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .bodi .container h1 {
+        font-size: 48px;
+    }
+
+    .bodi .container p {
+        font-size: 20px;
+    }
+
+    .bodi1 .container {
+        padding: 30px 20px;
+    }
+
+    .bodi1 h2 {
+        font-size: 32px;
+    }
+
+    .buten,
+    .buten1 {
+        padding: 10px 20px;
+        font-size: 16px;
+    }
+
+    ul {
+        font-size: 16px;
+    }
+}

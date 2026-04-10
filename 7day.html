@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Den 3 - Kazachstán</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bodi1">
+    <div class="container">
+      <h2>🏛️ Den 3 - Bayterek Tower</h2>
+      <ul>
+        <li>☕ Snídaně v hotelu</li>
+        <li>🚕 Taxi do centra města (24 EUR)</li>
+        <li>🏢 Návštěva Bayterek Tower (4,50 EUR)</li>
+        <li>➡️ Výhled na celé město z věže</li>
+        <li>🍽️ Oběd v místní restauraci</li>
+        <li>👟 Procházka po městě a nákupy</li>
+        <li>🌆 Večeře s výhledem na západ slunce</li>
+      </ul>
+      <img src="./src/bajterek.jpeg" alt="Bayterek Tower" />
+      <div
+        style="display: flex; gap: 15px; justify-content: center; width: 100%"
+      >
+        <button class="buten1"><a href="6day.html">← Zpět</a></button>
+        <button class="buten1"><a href="8day.html">Dále →</a></button>
+      </div>
+    </div>
+    <!-- Модальное окно для картинок -->
+    <div id="imageModal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <img id="modalImage" class="modal-image" alt="Увеличенная картинка" />
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

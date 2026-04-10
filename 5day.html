@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Den 1 - Kazachstán</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bodi1">
+    <div class="container">
+      <h2>🏨 Den 1 - Příjezd a Odpočinek</h2>
+      <ul>
+        <li>✈️ Přílet do Nursultanu (dříve Astaná)</li>
+        <li>🛏️ Check-in do hotelu</li>
+        <li>🍽️ Obhajerad v hotelové restauraci</li>
+        <li>🚶 Procházka po okolí hotelu</li>
+        <li>😴 Spánek a odpočinek</li>
+      </ul>
+      <img src="./src/odpocinek.jpeg" alt="Odpočinek" />
+      <div
+        style="display: flex; gap: 15px; justify-content: center; width: 100%"
+      >
+        <button class="buten1"><a href="4day.html">← Zpět</a></button>
+        <button class="buten1"><a href="6day.html">Dále →</a></button>
+      </div>
+    </div>
+    <!-- Модальное окно для картинок -->
+    <div id="imageModal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <img id="modalImage" class="modal-image" alt="Увеличенная картинка" />
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
